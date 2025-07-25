@@ -1,0 +1,1090 @@
+[
+  [
+    {
+      "name":"bugs_issues",
+      "natural_question":"Which comments report bugs, errors, or things not working?",
+      "must_include":[
+
+      ],
+      "should_include":[
+        "laptop",
+        "br",
+        "doesn't work",
+        "problem",
+        "buy",
+        "broken",
+        "new",
+        "issue",
+        "video",
+        "error",
+        "austin",
+        "cant",
+        "39",
+        "can't",
+        "crash",
+        "like",
+        "just",
+        "bug",
+        "framework"
+      ],
+      "must_exclude":[
+
+      ],
+      "regex_filters":[
+
+      ],
+      "score_weights":{
+        "tfidf":0.6,
+        "regex":0.2,
+        "question_mark":0.1,
+        "length":0.1
+      }
+    },
+    {
+      "name":"feature_requests",
+      "natural_question":"Which comments ask for new features or improvements?",
+      "must_include":[
+
+      ],
+      "should_include":[
+        "laptop",
+        "wish",
+        "br",
+        "austin",
+        "support",
+        "like",
+        "39",
+        "please include",
+        "just",
+        "framework",
+        "add",
+        "buy",
+        "feature",
+        "new",
+        "improve",
+        "can you",
+        "video",
+        "could you"
+      ],
+      "must_exclude":[
+
+      ],
+      "regex_filters":[
+
+      ],
+      "score_weights":{
+        "tfidf":0.6,
+        "regex":0.2,
+        "question_mark":0.1,
+        "length":0.1
+      }
+    },
+    {
+      "name":"praise_appreciation",
+      "natural_question":"Which comments express praise or appreciation?",
+      "must_include":[
+
+      ],
+      "should_include":[
+        "laptop",
+        "thank you",
+        "love",
+        "austin",
+        "like",
+        "br",
+        "helpful",
+        "best",
+        "amazing",
+        "just",
+        "thanks",
+        "framework",
+        "awesome",
+        "buy",
+        "39",
+        "new",
+        "great",
+        "video"
+      ],
+      "must_exclude":[
+
+      ],
+      "regex_filters":[
+
+      ],
+      "score_weights":{
+        "tfidf":0.6,
+        "regex":0.2,
+        "question_mark":0.1,
+        "length":0.1
+      }
+    },
+    {
+      "name":"viewer_questions",
+      "natural_question":"Which comments are direct questions from viewers?",
+      "must_include":[
+
+      ],
+      "should_include":[
+        "laptop",
+        "br",
+        "how",
+        "buy",
+        "new",
+        "video",
+        "austin",
+        "could",
+        "39",
+        "does",
+        "like",
+        "why",
+        "just",
+        "can",
+        "when",
+        "is",
+        "framework",
+        "where",
+        "what"
+      ],
+      "must_exclude":[
+
+      ],
+      "regex_filters":[
+        "\\?"
+      ],
+      "score_weights":{
+        "tfidf":0.6,
+        "regex":0.2,
+        "question_mark":0.1,
+        "length":0.1
+      }
+    },
+    {
+      "name":"universally_positive_feedback",
+      "natural_question":"Find comments that express clear positive feedback or testimonials.",
+      "must_include":[
+
+      ],
+      "should_include":[
+        "love",
+        "amazing",
+        "awesome",
+        "great",
+        "thank you",
+        "helped",
+        "best",
+        "fantastic",
+        "appreciate"
+      ],
+      "must_exclude":[
+
+      ],
+      "regex_filters":[
+
+      ],
+      "score_weights":{
+        "tfidf":0.6,
+        "regex":0.2,
+        "question_mark":0.1,
+        "length":0.1
+      }
+    },
+    {
+      "name":"constructive_criticism",
+      "natural_question":"Find polite\/constructive criticism or suggestions for improvement.",
+      "must_include":[
+
+      ],
+      "should_include":[
+        "could be better",
+        "suggest",
+        "improve",
+        "wish",
+        "not sure",
+        "maybe add",
+        "would like"
+      ],
+      "must_exclude":[
+
+      ],
+      "regex_filters":[
+
+      ],
+      "score_weights":{
+        "tfidf":0.6,
+        "regex":0.2,
+        "question_mark":0.1,
+        "length":0.1
+      }
+    }
+  ],
+  [
+    {
+      "name":"bugs_issues",
+      "natural_question":"Which comments report bugs, errors, or things not working?",
+      "must_include":[
+
+      ],
+      "should_include":[
+        "doesn't work",
+        "sarah",
+        "problem",
+        "broken",
+        "issue",
+        "video",
+        "error",
+        "love",
+        "videos",
+        "cant",
+        "hi",
+        "can't",
+        "crash",
+        "like",
+        "apple",
+        "congrats",
+        "bug",
+        "vision",
+        "pro"
+      ],
+      "must_exclude":[
+
+      ],
+      "regex_filters":[
+
+      ],
+      "score_weights":{
+        "tfidf":0.6,
+        "regex":0.2,
+        "question_mark":0.1,
+        "length":0.1
+      }
+    },
+    {
+      "name":"feature_requests",
+      "natural_question":"Which comments ask for new features or improvements?",
+      "must_include":[
+
+      ],
+      "should_include":[
+        "wish",
+        "love",
+        "apple",
+        "support",
+        "like",
+        "congrats",
+        "please include",
+        "sarah",
+        "videos",
+        "vision",
+        "add",
+        "feature",
+        "hi",
+        "improve",
+        "can you",
+        "video",
+        "pro",
+        "could you"
+      ],
+      "must_exclude":[
+
+      ],
+      "regex_filters":[
+
+      ],
+      "score_weights":{
+        "tfidf":0.6,
+        "regex":0.2,
+        "question_mark":0.1,
+        "length":0.1
+      }
+    },
+    {
+      "name":"praise_appreciation",
+      "natural_question":"Which comments express praise or appreciation?",
+      "must_include":[
+
+      ],
+      "should_include":[
+        "thank you",
+        "love",
+        "like",
+        "videos",
+        "helpful",
+        "sarah",
+        "congrats",
+        "best",
+        "amazing",
+        "thanks",
+        "awesome",
+        "vision",
+        "hi",
+        "apple",
+        "great",
+        "pro",
+        "video"
+      ],
+      "must_exclude":[
+
+      ],
+      "regex_filters":[
+
+      ],
+      "score_weights":{
+        "tfidf":0.6,
+        "regex":0.2,
+        "question_mark":0.1,
+        "length":0.1
+      }
+    },
+    {
+      "name":"viewer_questions",
+      "natural_question":"Which comments are direct questions from viewers?",
+      "must_include":[
+
+      ],
+      "should_include":[
+        "how",
+        "sarah",
+        "video",
+        "love",
+        "videos",
+        "could",
+        "hi",
+        "does",
+        "like",
+        "why",
+        "apple",
+        "can",
+        "congrats",
+        "when",
+        "is",
+        "vision",
+        "pro",
+        "where",
+        "what"
+      ],
+      "must_exclude":[
+
+      ],
+      "regex_filters":[
+        "\\?"
+      ],
+      "score_weights":{
+        "tfidf":0.6,
+        "regex":0.2,
+        "question_mark":0.1,
+        "length":0.1
+      }
+    },
+    {
+      "name":"universally_positive_feedback",
+      "natural_question":"Find comments that express clear positive feedback or testimonials.",
+      "must_include":[
+
+      ],
+      "should_include":[
+        "love",
+        "amazing",
+        "awesome",
+        "great",
+        "thank you",
+        "helped",
+        "best",
+        "fantastic",
+        "appreciate"
+      ],
+      "must_exclude":[
+
+      ],
+      "regex_filters":[
+
+      ],
+      "score_weights":{
+        "tfidf":0.6,
+        "regex":0.2,
+        "question_mark":0.1,
+        "length":0.1
+      }
+    },
+    {
+      "name":"constructive_criticism",
+      "natural_question":"Find polite\/constructive criticism or suggestions for improvement.",
+      "must_include":[
+
+      ],
+      "should_include":[
+        "could be better",
+        "suggest",
+        "improve",
+        "wish",
+        "not sure",
+        "maybe add",
+        "would like"
+      ],
+      "must_exclude":[
+
+      ],
+      "regex_filters":[
+
+      ],
+      "score_weights":{
+        "tfidf":0.6,
+        "regex":0.2,
+        "question_mark":0.1,
+        "length":0.1
+      }
+    }
+  ],
+  [
+    {
+      "name":"bugs_issues",
+      "natural_question":"Which comments report bugs, errors, or things not working?",
+      "must_include":[
+
+      ],
+      "should_include":[
+        "doesn't work",
+        "problem",
+        "real",
+        "broken",
+        "issue",
+        "toy",
+        "error",
+        "fnaf",
+        "dawko",
+        "script",
+        "movie",
+        "cant",
+        "think",
+        "bonnie",
+        "can't",
+        "crash",
+        "like",
+        "just",
+        "bug"
+      ],
+      "must_exclude":[
+
+      ],
+      "regex_filters":[
+
+      ],
+      "score_weights":{
+        "tfidf":0.6,
+        "regex":0.2,
+        "question_mark":0.1,
+        "length":0.1
+      }
+    },
+    {
+      "name":"feature_requests",
+      "natural_question":"Which comments ask for new features or improvements?",
+      "must_include":[
+
+      ],
+      "should_include":[
+        "wish",
+        "support",
+        "like",
+        "dawko",
+        "please include",
+        "script",
+        "just",
+        "movie",
+        "add",
+        "real",
+        "think",
+        "feature",
+        "improve",
+        "can you",
+        "toy",
+        "bonnie",
+        "could you",
+        "fnaf"
+      ],
+      "must_exclude":[
+
+      ],
+      "regex_filters":[
+
+      ],
+      "score_weights":{
+        "tfidf":0.6,
+        "regex":0.2,
+        "question_mark":0.1,
+        "length":0.1
+      }
+    },
+    {
+      "name":"praise_appreciation",
+      "natural_question":"Which comments express praise or appreciation?",
+      "must_include":[
+
+      ],
+      "should_include":[
+        "thank you",
+        "love",
+        "like",
+        "dawko",
+        "helpful",
+        "best",
+        "amazing",
+        "script",
+        "just",
+        "thanks",
+        "movie",
+        "awesome",
+        "real",
+        "think",
+        "bonnie",
+        "great",
+        "toy",
+        "fnaf"
+      ],
+      "must_exclude":[
+
+      ],
+      "regex_filters":[
+
+      ],
+      "score_weights":{
+        "tfidf":0.6,
+        "regex":0.2,
+        "question_mark":0.1,
+        "length":0.1
+      }
+    },
+    {
+      "name":"viewer_questions",
+      "natural_question":"Which comments are direct questions from viewers?",
+      "must_include":[
+
+      ],
+      "should_include":[
+        "how",
+        "real",
+        "toy",
+        "fnaf",
+        "dawko",
+        "script",
+        "movie",
+        "could",
+        "think",
+        "bonnie",
+        "does",
+        "like",
+        "why",
+        "just",
+        "can",
+        "when",
+        "is",
+        "where",
+        "what"
+      ],
+      "must_exclude":[
+
+      ],
+      "regex_filters":[
+        "\\?"
+      ],
+      "score_weights":{
+        "tfidf":0.6,
+        "regex":0.2,
+        "question_mark":0.1,
+        "length":0.1
+      }
+    },
+    {
+      "name":"universally_positive_feedback",
+      "natural_question":"Find comments that express clear positive feedback or testimonials.",
+      "must_include":[
+
+      ],
+      "should_include":[
+        "love",
+        "amazing",
+        "awesome",
+        "great",
+        "thank you",
+        "helped",
+        "best",
+        "fantastic",
+        "appreciate"
+      ],
+      "must_exclude":[
+
+      ],
+      "regex_filters":[
+
+      ],
+      "score_weights":{
+        "tfidf":0.6,
+        "regex":0.2,
+        "question_mark":0.1,
+        "length":0.1
+      }
+    },
+    {
+      "name":"constructive_criticism",
+      "natural_question":"Find polite\/constructive criticism or suggestions for improvement.",
+      "must_include":[
+
+      ],
+      "should_include":[
+        "could be better",
+        "suggest",
+        "improve",
+        "wish",
+        "not sure",
+        "maybe add",
+        "would like"
+      ],
+      "must_exclude":[
+
+      ],
+      "regex_filters":[
+
+      ],
+      "score_weights":{
+        "tfidf":0.6,
+        "regex":0.2,
+        "question_mark":0.1,
+        "length":0.1
+      }
+    }
+  ],
+  [
+    {
+      "name":"bugs_issues",
+      "natural_question":"Which comments report bugs, errors, or things not working?",
+      "must_include":[
+
+      ],
+      "should_include":[
+        "br",
+        "doesn't work",
+        "scott",
+        "nasa",
+        "problem",
+        "space",
+        "broken",
+        "issue",
+        "error",
+        "boeing",
+        "cant",
+        "39",
+        "can't",
+        "crash",
+        "like",
+        "just",
+        "starliner",
+        "bug",
+        "quot"
+      ],
+      "must_exclude":[
+
+      ],
+      "regex_filters":[
+
+      ],
+      "score_weights":{
+        "tfidf":0.6,
+        "regex":0.2,
+        "question_mark":0.1,
+        "length":0.1
+      }
+    },
+    {
+      "name":"feature_requests",
+      "natural_question":"Which comments ask for new features or improvements?",
+      "must_include":[
+
+      ],
+      "should_include":[
+        "br",
+        "wish",
+        "starliner",
+        "support",
+        "like",
+        "39",
+        "please include",
+        "scott",
+        "nasa",
+        "just",
+        "space",
+        "boeing",
+        "add",
+        "quot",
+        "feature",
+        "improve",
+        "can you",
+        "could you"
+      ],
+      "must_exclude":[
+
+      ],
+      "regex_filters":[
+
+      ],
+      "score_weights":{
+        "tfidf":0.6,
+        "regex":0.2,
+        "question_mark":0.1,
+        "length":0.1
+      }
+    },
+    {
+      "name":"praise_appreciation",
+      "natural_question":"Which comments express praise or appreciation?",
+      "must_include":[
+
+      ],
+      "should_include":[
+        "br",
+        "thank you",
+        "love",
+        "starliner",
+        "like",
+        "scott",
+        "helpful",
+        "best",
+        "amazing",
+        "just",
+        "nasa",
+        "thanks",
+        "awesome",
+        "space",
+        "boeing",
+        "quot",
+        "39",
+        "great"
+      ],
+      "must_exclude":[
+
+      ],
+      "regex_filters":[
+
+      ],
+      "score_weights":{
+        "tfidf":0.6,
+        "regex":0.2,
+        "question_mark":0.1,
+        "length":0.1
+      }
+    },
+    {
+      "name":"viewer_questions",
+      "natural_question":"Which comments are direct questions from viewers?",
+      "must_include":[
+
+      ],
+      "should_include":[
+        "br",
+        "scott",
+        "how",
+        "nasa",
+        "space",
+        "could",
+        "boeing",
+        "39",
+        "does",
+        "like",
+        "why",
+        "just",
+        "can",
+        "starliner",
+        "when",
+        "is",
+        "quot",
+        "where",
+        "what"
+      ],
+      "must_exclude":[
+
+      ],
+      "regex_filters":[
+        "\\?"
+      ],
+      "score_weights":{
+        "tfidf":0.6,
+        "regex":0.2,
+        "question_mark":0.1,
+        "length":0.1
+      }
+    },
+    {
+      "name":"universally_positive_feedback",
+      "natural_question":"Find comments that express clear positive feedback or testimonials.",
+      "must_include":[
+
+      ],
+      "should_include":[
+        "love",
+        "amazing",
+        "awesome",
+        "great",
+        "thank you",
+        "helped",
+        "best",
+        "fantastic",
+        "appreciate"
+      ],
+      "must_exclude":[
+
+      ],
+      "regex_filters":[
+
+      ],
+      "score_weights":{
+        "tfidf":0.6,
+        "regex":0.2,
+        "question_mark":0.1,
+        "length":0.1
+      }
+    },
+    {
+      "name":"constructive_criticism",
+      "natural_question":"Find polite\/constructive criticism or suggestions for improvement.",
+      "must_include":[
+
+      ],
+      "should_include":[
+        "could be better",
+        "suggest",
+        "improve",
+        "wish",
+        "not sure",
+        "maybe add",
+        "would like"
+      ],
+      "must_exclude":[
+
+      ],
+      "regex_filters":[
+
+      ],
+      "score_weights":{
+        "tfidf":0.6,
+        "regex":0.2,
+        "question_mark":0.1,
+        "length":0.1
+      }
+    }
+  ],
+  [
+    {
+      "name":"bugs_issues",
+      "natural_question":"Which comments report bugs, errors, or things not working?",
+      "must_include":[
+
+      ],
+      "should_include":[
+        "doesn't work",
+        "problem",
+        "want",
+        "broken",
+        "issue",
+        "video",
+        "error",
+        "love",
+        "girls",
+        "goats",
+        "thank",
+        "cant",
+        "can't",
+        "crash",
+        "like",
+        "bug",
+        "nice",
+        "beautiful",
+        "julia"
+      ],
+      "must_exclude":[
+
+      ],
+      "regex_filters":[
+
+      ],
+      "score_weights":{
+        "tfidf":0.6,
+        "regex":0.2,
+        "question_mark":0.1,
+        "length":0.1
+      }
+    },
+    {
+      "name":"feature_requests",
+      "natural_question":"Which comments ask for new features or improvements?",
+      "must_include":[
+
+      ],
+      "should_include":[
+        "wish",
+        "love",
+        "girls",
+        "support",
+        "like",
+        "goats",
+        "please include",
+        "want",
+        "julia",
+        "thank",
+        "nice",
+        "add",
+        "beautiful",
+        "feature",
+        "improve",
+        "can you",
+        "video",
+        "could you"
+      ],
+      "must_exclude":[
+
+      ],
+      "regex_filters":[
+
+      ],
+      "score_weights":{
+        "tfidf":0.6,
+        "regex":0.2,
+        "question_mark":0.1,
+        "length":0.1
+      }
+    },
+    {
+      "name":"praise_appreciation",
+      "natural_question":"Which comments express praise or appreciation?",
+      "must_include":[
+
+      ],
+      "should_include":[
+        "thank you",
+        "love",
+        "girls",
+        "like",
+        "helpful",
+        "goats",
+        "best",
+        "amazing",
+        "want",
+        "thanks",
+        "thank",
+        "awesome",
+        "nice",
+        "beautiful",
+        "great",
+        "julia",
+        "video"
+      ],
+      "must_exclude":[
+
+      ],
+      "regex_filters":[
+
+      ],
+      "score_weights":{
+        "tfidf":0.6,
+        "regex":0.2,
+        "question_mark":0.1,
+        "length":0.1
+      }
+    },
+    {
+      "name":"viewer_questions",
+      "natural_question":"Which comments are direct questions from viewers?",
+      "must_include":[
+
+      ],
+      "should_include":[
+        "how",
+        "want",
+        "video",
+        "love",
+        "girls",
+        "goats",
+        "thank",
+        "could",
+        "does",
+        "like",
+        "why",
+        "can",
+        "when",
+        "is",
+        "nice",
+        "beautiful",
+        "julia",
+        "where",
+        "what"
+      ],
+      "must_exclude":[
+
+      ],
+      "regex_filters":[
+        "\\?"
+      ],
+      "score_weights":{
+        "tfidf":0.6,
+        "regex":0.2,
+        "question_mark":0.1,
+        "length":0.1
+      }
+    },
+    {
+      "name":"universally_positive_feedback",
+      "natural_question":"Find comments that express clear positive feedback or testimonials.",
+      "must_include":[
+
+      ],
+      "should_include":[
+        "love",
+        "amazing",
+        "awesome",
+        "great",
+        "thank you",
+        "helped",
+        "best",
+        "fantastic",
+        "appreciate"
+      ],
+      "must_exclude":[
+
+      ],
+      "regex_filters":[
+
+      ],
+      "score_weights":{
+        "tfidf":0.6,
+        "regex":0.2,
+        "question_mark":0.1,
+        "length":0.1
+      }
+    },
+    {
+      "name":"constructive_criticism",
+      "natural_question":"Find polite\/constructive criticism or suggestions for improvement.",
+      "must_include":[
+
+      ],
+      "should_include":[
+        "could be better",
+        "suggest",
+        "improve",
+        "wish",
+        "not sure",
+        "maybe add",
+        "would like"
+      ],
+      "must_exclude":[
+
+      ],
+      "regex_filters":[
+
+      ],
+      "score_weights":{
+        "tfidf":0.6,
+        "regex":0.2,
+        "question_mark":0.1,
+        "length":0.1
+      }
+    }
+  ]
+]
